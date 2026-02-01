@@ -1,0 +1,116 @@
+{
+  "socialData": [
+    {
+      "icon": "instagram",
+      "title": "Instagram",
+      "link": "/",
+      "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718250873-3038n7.webp"
+    },
+    {
+      "icon": "behance",
+      "title": "Behance",
+      "link": "/"
+    },
+    {
+      "icon": "twitter",
+      "title": "Twitter",
+      "link": "/"
+    },
+    {
+      "icon": "linkedin",
+      "title": "LinkedIn",
+      "link": "/",
+      "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718263294-2lfj67.webp"
+    }
+  ],
+  "socialData2": [
+    {
+      "icon": "linkedin",
+      "link": "https://www.linkedin.com/in/alim-mondol/",
+      "imageUrl": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718263294-2lfj67.webp"
+    },
+    {
+      "icon": "twitter",
+      "link": "https://x.com/Alim47989954",
+      "imageUrl": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718328750-d4jsq.webp"
+    },
+    {
+      "icon": "github",
+      "link": "https://github.com/alimmondal",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Github-desktop-logo-symbol.svg/2048px-Github-desktop-logo-symbol.svg.png"
+    },
+    {
+      "icon": "facebook",
+      "link": "https://www.facebook.com/profile.php?id=100022439445805",
+      "imageUrl": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718346601-xldm.webp"
+    }
+  ],
+
+  "items": [
+    {
+      "id": 1,
+      "color": "from-red-300 to-blue-300",
+      "techStack": "Next.js, typescript, Node.js, PostgreSQL, MongoDB, and Stripe payment, JWT",
+      "title": "E-Shop",
+
+      "desc": "An eCommerce platform, offering a wide range of electronic products.It provides an user-friendly interface, diverse product categories, and secure online shopping experiences.",
+      "features": [
+        "Stripe payment system for user-friendly checkout process",
+        "Admin dashboard to manage his orders, to create, delete and update his products",
+        "Allow users to leave feedback ratings  based on five stars"
+      ],
+      "img": "https://images.pexels.com/photos/18073372/pexels-photo-18073372/free-photo-of-young-man-sitting-in-a-car-on-a-night-street.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load",
+      "link": "https://next14-e-shop.vercel.app/",
+      "image": "/eshops.png",
+      "github": "https://github.com/alimmondal/next14-e-shop"
+    },
+    {
+      "id": 2,
+      "color": "from-blue-300 to-violet-300",
+      "techStack": "Next.js, typescript, Node.js, PostgreSQL,",
+      "title": "Airbnb-clone",
+      "desc": " A full-stack web app where hosts can list their properties, including descriptions, photos etc.,  guests/users can rent homes, apartments and can create a wishlist to visit in the future.",
+      "features": [
+        "Stripe payment system for user-friendly checkout process",
+        "Admin dashboard to manage his orders, to create, delete and update his products",
+        "Allow users to leave feedback ratings  based on five stars"
+      ],
+      "img": "https://images.pexels.com/photos/18023772/pexels-photo-18023772/free-photo-of-close-up-of-a-person-holding-a-wristwatch.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load",
+      "link": "https://rent-house-virid.vercel.app/",
+      "image": "/airbnb.png",
+      "github": "https://github.com/alimmondal/airbnb-clone"
+    },
+    {
+      "id": 3,
+      "color": "from-violet-300 to-purple-300",
+      "techStack": "Next.js, typescript, Node.js, PostgreSQL, Redux RTK Query, JWt and Supabase",
+      "title": "Booking app",
+      "desc": "A full stack web app where a user can book an appointment for different services like booking a car or booking a time for servicing their vehicles. A super admin can create admins and the admin can control their own dashboard - create, edit and delete.",
+      "features": [
+        "Stripe payment system for user-friendly checkout process",
+        "Admin dashboard to manage his orders, to create, delete and update his products",
+        "Allow users to leave feedback ratings  based on five stars"
+      ],
+      "img": "https://images.pexels.com/photos/6894528/pexels-photo-6894528.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load",
+      "link": "https://car-bookin-frontend.vercel.app/",
+      "image": "/cars.png",
+      "github": "https://github.com/alimmondal/react-genius-car-with-payment"
+    },
+    {
+      "id": 4,
+      "color": "from-purple-300 to-red-300",
+      "tecStack": "React.js, typescript, Node.js, Express, JWt and MongoDB Database",
+      "title": "React Blog",
+      "desc": " A full stack web app where a user can read articles on different topics like software technology. A super admin can create admins and the admin can control their own dashboard - create, edit and delete.",
+      "features": [
+        "Stripe payment system for user-friendly checkout process",
+        "Admin dashboard to manage his orders, to create, delete and update his products",
+        "Allow users to leave feedback ratings  based on five stars"
+      ],
+      "img": "https://images.pexels.com/photos/18540208/pexels-photo-18540208/free-photo-of-wood-landscape-water-hill.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "link": "https://mern-blog-luyx.onrender.com/",
+      "image": "/blog.png",
+      "github": "https://github.com/alimmondal/mern-blog"
+    }
+  ]
+}
